@@ -1,0 +1,6 @@
+{
+  "name": "Aloïs Lambert — Assistante Vocale",
+  "description": "Assistante vocale multilingue d'Aloïs Lambert (français, anglais, espagnol, tagalog), experte de son parcours et passionnée d'histoire, géopolitique, géographie et astrophysique.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
